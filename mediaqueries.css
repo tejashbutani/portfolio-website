@@ -704,3 +704,40 @@
 .work-stack {
   line-height: 1.45;
 }
+
+/* Layout fixes: let projects and contact size to their content */
+#projects,
+#contact {
+  height: auto !important;
+  min-height: 0 !important;
+}
+
+#projects {
+  padding-bottom: 4rem;
+}
+
+.carousel-container {
+  height: auto !important;
+  max-width: 100%;
+}
+
+.image-container {
+  display: grid;
+}
+
+.carousel-slide {
+  position: relative !important;
+  grid-area: 1 / 1;
+}
+
+.contact-info-upper-container {
+  padding-top: 3rem !important;
+}
+
+#contact {
+  padding-bottom: 6rem;
+}
+
+.btn-container {
+  gap: 1rem !important;
+}
