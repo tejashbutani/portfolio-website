@@ -707,3 +707,43 @@ article {
   }
 
 }
+/* Featured work */
+.work-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.5rem;
+  max-width: 1100px;
+  margin: 0 auto 3rem;
+}
+
+.work-card {
+  text-align: left;
+  height: 100%;
+  box-sizing: border-box;
+}
+
+.work-card h2 {
+  margin-bottom: 0.75rem;
+}
+
+.work-card h3 {
+  color: rgb(223, 223, 223);
+  font-weight: 400;
+  line-height: 1.5;
+}
+
+.work-result {
+  color: rgb(32, 211, 145);
+  font-weight: 600;
+  margin-top: 0.75rem;
+}
+
+.work-stack {
+  color: rgb(131, 131, 131);
+  margin-top: 0.5rem;
+  font-size: 0.95rem;
+}
+
+.apps-label {
+  margin-bottom: 1rem;
+}

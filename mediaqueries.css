@@ -685,3 +685,22 @@
     display: none;
   }
 }
+@media screen and (max-width: 900px) {
+  .work-grid {
+    grid-template-columns: 1fr;
+    padding: 0 1rem;
+  }
+}
+
+.work-card {
+  height: auto !important;
+  min-height: 0 !important;
+  width: auto !important;
+  overflow: visible;
+}
+
+.work-card h3,
+.work-result,
+.work-stack {
+  line-height: 1.45;
+}
